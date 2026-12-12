@@ -1,0 +1,5 @@
+print(round(6.734,2))
+print(round(3.66))
+print(round(3.22,-3))
+print(round(3.5))
+print(round(4.5))

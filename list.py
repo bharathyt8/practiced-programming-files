@@ -1,0 +1,11 @@
+numbers = [10,20,30,40,50,60,40,80]
+numbers.extend([20,30,40])
+numbers.insert(5,56)
+numbers.append(30)
+print(max(numbers))
+print(min(numbers))
+numbers.remove(10)
+print(numbers.pop(3))
+print(numbers)
+numbers.sort()
+print("after sorting",numbers)
